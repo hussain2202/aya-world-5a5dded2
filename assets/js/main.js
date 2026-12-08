@@ -483,15 +483,22 @@
       } catch (err) { enableAudio(); }
     }
 
-    playBtn.addEventListener('click', function () {
-      if (audio.paused) {
-        var p = audio.play();
-        if (p && p.catch) {
-          p.catch(function () { toast('الصوت مش شغال، جرّبي تدوسي تاني'); });
-        }
-      } else {
-        audio.pause();
+    function startAudioFromTap() {
+      // Set the source and call play() directly in the user's tap gesture.
+      // This lets the hero 'start your surprise' button begin the music too.
+      enableAudio();
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { toast('الصوت مش شغال، جرّبي تدوسي تاني'); });
       }
+    }
+
+    var heroStart = document.querySelector('.hero-cta');
+    if (heroStart) heroStart.addEventListener('click', startAudioFromTap);
+
+    playBtn.addEventListener('click', function () {
+      if (audio.paused) startAudioFromTap();
+      else audio.pause();
     });
 
     audio.addEventListener('play', function () {
