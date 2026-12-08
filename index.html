@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05030a">
+<title>عالم خاص لآية 👑</title>
+<meta name="description" content="عالم صغير معمول مخصوص لآية… من أخوها.">
+<meta property="og:title" content="عالم خاص لآية 👑">
+<meta property="og:description" content="عالم صغير معمول مخصوص لآية… من أخوها.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0714'/%3E%3Cpath d='M12 44h40l-4-22-10 8-8-14-8 14-10-8z' fill='%23d4af37'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/cinzel-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/amiri-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main>
+
+  <!-- ============ 1. HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <h1 class="hero-title">
+        <span class="gold-text">AYA</span>
+        <svg class="hero-crown" viewBox="0 0 120 96" aria-hidden="true">
+          <defs>
+            <linearGradient id="hGold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fff6d5"/>
+              <stop offset="28%" stop-color="#f4d98b"/>
+              <stop offset="58%" stop-color="#d4af37"/>
+              <stop offset="78%" stop-color="#8a6a1d"/>
+              <stop offset="100%" stop-color="#f3d98b"/>
+            </linearGradient>
+            <filter id="hGlow" x="-60%" y="-60%" width="220%" height="220%">
+              <feGaussianBlur stdDeviation="3.2" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <g filter="url(#hGlow)" fill="url(#hGold)">
+            <path d="M14 78h92l-7-44-22 17-11-31-11 31-22-17z"/>
+            <rect x="14" y="80" width="92" height="7" rx="3.5"/>
+          </g>
+          <g fill="#fff6d5"><circle cx="60" cy="18" r="4.6"/><circle cx="23" cy="30" r="3.6"/><circle cx="97" cy="30" r="3.6"/></g>
+          <g fill="#ff9ecb" opacity=".9"><circle cx="42" cy="66" r="2.6"/><circle cx="60" cy="62" r="2.6"/><circle cx="78" cy="66" r="2.6"/></g>
+        </svg>
+      </h1>
+      <p class="hero-sub">لأجمل أخت في الدنيا ❤️</p>
+
+      <a class="btn-gold hero-cta" href="#gallery">افتحي مفاجأتك ✨</a>
+
+      <div class="scroll-hint" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- ============ 2. GALLERY ============ -->
+  <section class="section" id="gallery">
+    <header class="sec-head reveal">
+      <span class="sec-orn" aria-hidden="true">✦</span>
+      <h2 class="sec-title gold-text">أحلى ذكرياتنا ❤️</h2>
+      <p class="sec-sub">دوسي على أي صورة تشوفيها كبيرة</p>
+    </header>
+
+    <div class="gallery">
+      <button class="shot reveal" type="button" data-i="0" aria-label="تكبير الصورة ١">
+        <img src="assets/img/aya-1.jpg" width="720" height="1280" alt="ذكرى ١" loading="eager" decoding="async">
+      </button>
+      <button class="shot reveal" type="button" data-i="1" aria-label="تكبير الصورة ٢">
+        <img src="assets/img/aya-2.jpg" width="720" height="1280" alt="ذكرى ٢" loading="lazy" decoding="async">
+      </button>
+      <button class="shot reveal" type="button" data-i="2" aria-label="تكبير الصورة ٣">
+        <img src="assets/img/aya-3.jpg" width="720" height="1280" alt="ذكرى ٣" loading="lazy" decoding="async">
+      </button>
+      <button class="shot reveal" type="button" data-i="3" aria-label="تكبير الصورة ٤">
+        <img src="assets/img/aya-4.jpg" width="720" height="1280" alt="ذكرى ٤" loading="lazy" decoding="async">
+      </button>
+      <button class="shot reveal" type="button" data-i="4" aria-label="تكبير الصورة ٥">
+        <img src="assets/img/aya-5.jpg" width="720" height="1280" alt="ذكرى ٥" loading="lazy" decoding="async">
+      </button>
+      <button class="shot reveal" type="button" data-i="5" aria-label="تكبير الصورة ٦">
+        <img src="assets/img/aya-6.jpg" width="736" height="981" alt="ذكرى ٦" loading="lazy" decoding="async">
+      </button>
+      <button class="shot reveal" type="button" data-i="6" aria-label="تكبير الصورة ٧">
+        <img src="assets/img/aya-7.jpg" width="720" height="1280" alt="ذكرى ٧" loading="lazy" decoding="async">
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ 3. LETTER ============ -->
+  <section class="section" id="letter">
+    <header class="sec-head reveal">
+      <span class="sec-orn" aria-hidden="true">✦</span>
+      <h2 class="sec-title gold-text">رسالة ليكي 💌</h2>
+      <p class="sec-sub">في حاجة مكتوبة جوه الظرف… دوسي عليه</p>
+    </header>
+
+    <div class="env-wrap reveal" id="envWrap">
+      <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="letterCard" aria-label="افتحي الظرف">
+        <span class="env-body">
+          <span class="env-paper" aria-hidden="true"></span>
+        </span>
+        <span class="env-flap" aria-hidden="true"></span>
+        <span class="env-seal" aria-hidden="true">👑</span>
+        <span class="env-hint">دوسي هنا</span>
+      </button>
+
+      <article class="letter" id="letterCard" hidden>
+        <span class="letter-mark" aria-hidden="true">❦</span>
+        <p>آية، يمكن مش بقولك دايماً إنتِ غالية عندي قد إيه، بس الحقيقة إن وجودك في حياتي نعمة كبيرة.</p>
+        <p>إنتِ مش مجرد أختي، إنتِ صاحبتي وسندي وجزء من أحلى ذكرياتي.</p>
+        <p>عارف إني ساعات برخم عليكي وبضايقك، بس ده عمره ما يغير مكانتك عندي.</p>
+        <p>وعشان عملت موقع لحد تاني ومعملتش ليكي، مينفعش تزعلي بقى 😂❤️</p>
+        <p>إنتِ ليكي عالمك الخاص ومكانتك اللي محدش يقدر ياخدها.</p>
+        <p class="letter-love">بحبك يا آية، وربنا يخليكي ليا دايماً ❤️</p>
+        <span class="letter-sign">— أخوكي</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 4. FOUR CARDS ============ -->
+  <section class="section" id="sister">
+    <header class="sec-head reveal">
+      <span class="sec-orn" aria-hidden="true">✦</span>
+      <h2 class="sec-title gold-text">إنتِ إيه بالنسبالي</h2>
+    </header>
+
+    <div class="cards">
+      <article class="card reveal">
+        <span class="card-ico" aria-hidden="true">👑</span>
+        <h3>أحلى أخت في الدنيا</h3>
+      </article>
+      <article class="card reveal">
+        <span class="card-ico" aria-hidden="true">❤️</span>
+        <h3>وجودك في حياتي نعمة</h3>
+      </article>
+      <article class="card reveal">
+        <span class="card-ico" aria-hidden="true">✨</span>
+        <h3>ضحكتك بتفرحني</h3>
+      </article>
+      <article class="card reveal">
+        <span class="card-ico" aria-hidden="true">🫶</span>
+        <h3>هفضل أخوكي وسندك دايماً</h3>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 5. SURPRISE ============ -->
+  <section class="section" id="surprise">
+    <header class="sec-head reveal">
+      <span class="sec-orn" aria-hidden="true">✦</span>
+      <h2 class="sec-title gold-text">لسه زعلانة مني يا آية؟ 😂</h2>
+    </header>
+
+    <div class="surprise-actions reveal">
+      <button class="btn-gold" id="forgiveBtn" type="button">خلاص سامحتك ❤️</button>
+      <button class="btn-ghost" id="angryBtn" type="button">لا لسه زعلانة 😒</button>
+    </div>
+
+    <p class="surprise-msg" id="surpriseMsg" role="status" aria-live="polite"></p>
+  </section>
+
+  <!-- ============ 6. FINAL ============ -->
+  <section class="final" id="final">
+    <div class="final-inner reveal">
+      <svg class="final-crown" viewBox="0 0 120 96" aria-hidden="true">
+        <defs>
+          <linearGradient id="fGold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fff6d5"/>
+            <stop offset="28%" stop-color="#f4d98b"/>
+            <stop offset="58%" stop-color="#d4af37"/>
+            <stop offset="78%" stop-color="#8a6a1d"/>
+            <stop offset="100%" stop-color="#f3d98b"/>
+          </linearGradient>
+          <filter id="fGlow" x="-60%" y="-60%" width="220%" height="220%">
+            <feGaussianBlur stdDeviation="3.6" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <g filter="url(#fGlow)" fill="url(#fGold)">
+          <path d="M14 78h92l-7-44-22 17-11-31-11 31-22-17z"/>
+          <rect x="14" y="80" width="92" height="7" rx="3.5"/>
+        </g>
+        <g fill="#fff6d5"><circle cx="60" cy="18" r="4.6"/><circle cx="23" cy="30" r="3.6"/><circle cx="97" cy="30" r="3.6"/></g>
+        <g fill="#ff9ecb" opacity=".9"><circle cx="42" cy="66" r="2.6"/><circle cx="60" cy="62" r="2.6"/><circle cx="78" cy="66" r="2.6"/></g>
+      </svg>
+      <h2 class="gold-text">إنتِ أختي وفخري يا آية 👑</h2>
+      <p class="final-line">مهما الدنيا اتغيرت، هتفضلي دايماً أختي وحبيبتي.</p>
+      <p class="love">LOVE YOU, SIS ❤️</p>
+
+      <div class="signature">
+        <span class="sig-line" aria-hidden="true"></span>
+        <span class="sig-text gold-text">قلب البشمهندس</span>
+        <span class="sig-line" aria-hidden="true"></span>
+      </div>
+
+      <span class="final-orn" aria-hidden="true">✦ ✦ ✦</span>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ MUSIC PLAYER ============ -->
+<div class="player" id="player" hidden>
+  <button class="p-btn" id="playBtn" type="button" aria-label="تشغيل الموسيقى" aria-pressed="false">
+    <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+  </button>
+  <button class="p-btn" id="muteBtn" type="button" aria-label="كتم الصوت" aria-pressed="false">
+    <svg class="i-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3.2L12 5v14L7.2 15H4z"/><path d="M15.6 8.6a4.8 4.8 0 010 6.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <svg class="i-mute" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3.2L12 5v14L7.2 15H4z"/><path d="M16 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+  <span class="p-label">الموسيقى</span>
+</div>
+
+<audio id="music" data-src="assets/audio/song.mp3" preload="metadata" loop playsinline></audio>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصورة" hidden>
+  <button class="lb-close" id="lbClose" type="button" aria-label="إغلاق">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="الصورة السابقة">›</button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="الصورة التالية">‹</button>
+  <span class="lb-count" id="lbCount" aria-hidden="true"></span>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <p style="position:fixed;inset-inline:0;bottom:0;margin:0;padding:14px;background:#12081f;color:#f4ecdd;text-align:center;font-family:sans-serif;z-index:99">
+    الصور والرسالة موجودين، بس الحركات والموسيقى محتاجين المتصفح يشغّل الجافاسكريبت.
+  </p>
+</noscript>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
